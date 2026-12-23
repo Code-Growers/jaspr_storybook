@@ -3,11 +3,11 @@
 Render real Jaspr components in Storybook. This Dart package supplies component
 builders and the browser runtime; the companion npm package
 `@codegrowers/storybook-jaspr-vite` supplies the renderer and Vite integration.
-Use `jaspr_storybook` `1.1.0-beta.1` with npm framework `2.0.0-beta.0`
+Use `jaspr_storybook` `1.1.0-beta.2` with npm framework `2.0.0-beta.0`
 and Storybook `11.0.0-beta.3`.
 
 ```sh
-dart pub add --dev jaspr_storybook:1.1.0-beta.1
+dart pub add --dev jaspr_storybook:1.1.0-beta.2
 ```
 
 MIT licensed. [Framework source](https://github.com/Code-Growers/storybook-jaspr-vite) · [npm package](https://www.npmjs.com/package/@codegrowers/storybook-jaspr-vite).

@@ -1,8 +1,8 @@
 # Storybook 11 for Jaspr
 
-The beta pair is `jaspr_storybook 1.1.0-beta.1` and
+The beta pair is `jaspr_storybook 1.1.0-beta.2` and
 `@codegrowers/storybook-jaspr-vite 2.0.0-beta.0`, tested with Storybook
-`11.0.0-beta.3`, Jaspr `0.24.0-beta.1`, Vite `8.3.5`, Bun `1.4.2`,
+`11.0.0-beta.3`, Jaspr `0.24.0-beta.3`, Vite `8.3.8`, Bun `1.4.2`,
 TypeScript `6.0.3`, and Vitest `4.1.12`. Keep all Storybook packages on the same
 exact beta. The stable npm 1.x line supports Storybook 10; Dart 1.0.x supports
 Jaspr 0.23. Node execution has not been verified.
@@ -10,8 +10,8 @@ Jaspr 0.23. Node execution has not been verified.
 ## Install
 
 ```sh
-dart pub add --dev jaspr_storybook:1.1.0-beta.1
-bun add --dev @codegrowers/storybook-jaspr-vite@2.0.0-beta.0 storybook@11.0.0-beta.3 @storybook/addon-docs@11.0.0-beta.3 vite@8.3.5
+dart pub add --dev jaspr_storybook:1.1.0-beta.2
+bun add --dev @codegrowers/storybook-jaspr-vite@2.0.0-beta.0 storybook@11.0.0-beta.3 @storybook/addon-docs@11.0.0-beta.3 vite@8.3.8
 ```
 
 Register client-side Dart builders with `registerStorybook`, and use their keys

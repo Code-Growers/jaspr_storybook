@@ -266,8 +266,16 @@ class _StorySlot extends ChildSlot {
   final Component child;
 
   @override
-  ChildSlotRenderObject createRenderObject(SlottedDomRenderObject parent) =>
-      ChildSlotRenderObject(container, parent);
+  ChildSlotRenderObject createRenderObject(SlottedDomRenderObject parent) {
+    // Jaspr 0.24.0-beta.3 swapped the arguments of the unnamed constructor.
+    // `between` takes the same arguments in every 0.24 beta.
+    final start = web.document.createComment('');
+    final end = web.document.createComment('');
+    container
+      ..appendChild(start)
+      ..appendChild(end);
+    return ChildSlotRenderObject.between(parent, start, end);
+  }
 
   @override
   bool canUpdate(ChildSlot oldComponent) =>

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0-beta.2
+
+- Fix compilation with Jaspr 0.24.0-beta.3. Earlier 0.24 betas keep working.
+- Update the documented Vite version to 8.3.8, which fixes a remote code execution
+  vulnerability in network-exposed development servers (GHSA-p4f5-76q4-ffq7).
+
 ## 1.1.0-beta.1
 
 - Add a VM-only metadata generator for resolved Dart APIs, constructor defaults, source mappings and marked examples.

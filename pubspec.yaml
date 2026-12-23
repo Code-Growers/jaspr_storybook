@@ -1,6 +1,6 @@
 name: jaspr_storybook
 description: Render real Jaspr components in Storybook with live arguments, actions, and isolated component lifecycles.
-version: 1.1.0-beta.1
+version: 1.1.0-beta.2
 homepage: https://github.com/Code-Growers/jaspr_storybook
 repository: https://github.com/Code-Growers/jaspr_storybook
 issue_tracker: https://github.com/Code-Growers/jaspr_storybook/issues

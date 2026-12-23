@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    # No lockfile is committed, so a weekly run notices breaking Jaspr betas.
+    - cron: '0 6 * * 1'
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: dart-lang/setup-dart@v1
+      - run: dart pub get
+      - run: dart format --output=none --set-exit-if-changed .
+      - run: dart analyze
+      - run: dart test
+      # The tests run on the VM and never load the browser runtime.
+      - run: dart compile js example/main.dart -o "$RUNNER_TEMP/main.js"
+      - run: dart pub publish --dry-run
