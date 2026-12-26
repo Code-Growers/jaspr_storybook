@@ -5,7 +5,7 @@ on:
     branches: [main]
   pull_request:
   schedule:
-    # No lockfile is committed, so a weekly run notices breaking Jaspr betas.
+    # No pubspec.lock is committed, so a weekly run notices breaking Jaspr betas.
     - cron: '0 6 * * 1'
 
 permissions:
